@@ -32,7 +32,7 @@ Tools: Git, Veeva Vault, SOLIDWORKS<br>
 Education: BS Computer Science @ Florida State University<br>
 Certs: Certified SOLIDWORKS Associate (CSWA)<br>
 <br>
-Interested in cybersecurity and encryption systems, discrete math, cool graphical hardware, and minecraft.
+Interested in cybersecurity and encryption systems, discrete math, cool graphical hardware, and minecraft. I’m a computer science student at Florida State University, graduating in May 2028. At Glaukos, I worked on threat modeling and vulnerability assessment. I’m interested in building software that helps developers find and fix security issues.
 </td>
 </tr>
 </table>
