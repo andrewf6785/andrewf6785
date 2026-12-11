@@ -34,7 +34,7 @@ Certs: Certified SOLIDWORKS Associate (CSWA)<br>
 <br>
 Interested in cybersecurity and encryption systems, discrete math, cool graphical hardware, and minecraft.
 <br>
-I’m a computer science student at Florida State University. At Glaukos Corporation, I worked on threat modeling and vulnerability assessment. I want to build software that helps developers find and fix security issues.
+I want to build software that helps developers find and fix security issues.
 </td>
 </tr>
 </table>
